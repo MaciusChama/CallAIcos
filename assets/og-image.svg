@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <!-- Vista previa para Open Graph: sustituir por una imagen PNG real (1200x630) -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07080c"/>
+      <stop offset="0.6" stop-color="#0b0d14"/>
+      <stop offset="1" stop-color="#0a0c12"/>
+    </linearGradient>
+    <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7dd3fc"/>
+      <stop offset="0.55" stop-color="#818cf8"/>
+      <stop offset="1" stop-color="#c084fc"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1140" height="570" x="30" y="30" rx="28" fill="none" stroke="rgba(255,255,255,0.14)" stroke-width="1.5"/>
+  <g opacity="0.5">
+    <circle cx="980" cy="120" r="220" fill="url(#acc)" opacity="0.18"/>
+    <circle cx="100" cy="520" r="260" fill="url(#acc)" opacity="0.12"/>
+  </g>
+  <g transform="translate(64,64)">
+    <rect width="64" height="64" rx="16" fill="none" stroke="rgba(255,255,255,0.2)" stroke-width="2"/>
+    <path d="M32 12l4 12 12 4-12 4-4 12-4-12-12-4 12-4z" fill="url(#acc)"/>
+    <circle cx="32" cy="52" r="4.5" fill="url(#acc)"/>
+  </g>
+  <text x="64" y="176" font-family="Sora, Arial, sans-serif" font-size="66" font-weight="800" fill="#f1f3f8" letter-spacing="-1">CallAIcos</text>
+  <text x="64" y="240" font-family="Inter, Arial, sans-serif" font-size="34" fill="#9aa1b2">Tu negocio, trabajando en automático</text>
+  <g transform="translate(640,150)">
+    <rect width="470" height="320" rx="20" fill="rgba(20,24,36,0.85)" stroke="rgba(255,255,255,0.16)" stroke-width="1.5"/>
+    <circle cx="90" cy="160" r="52" fill="none" stroke="url(#acc)" stroke-width="2" opacity="0.9"/>
+    <path d="M-60 160 L30 160 M150 160 L240 160 M150 70 L240 70 M150 250 L240 250" stroke="#818cf8" stroke-width="3" stroke-dasharray="18 14" fill="none"/>
+    <circle cx="90" cy="160" r="8" fill="#7dd3fc"/>
+    <circle cx="48" cy="160" r="8" fill="#818cf8"/>
+    <circle cx="132" cy="160" r="8" fill="#c084fc"/>
+    <rect x="240" y="40" width="200" height="52" rx="12" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.14)"/>
+    <rect x="240" y="134" width="200" height="52" rx="12" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.14)"/>
+    <rect x="240" y="228" width="200" height="52" rx="12" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.14)"/>
+  </g>
+  <text x="64" y="582" font-family="Inter, Arial, sans-serif" font-size="22" fill="#8b93a7">Automatización · IA · Web · Marketing</text>
+</svg>

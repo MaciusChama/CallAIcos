@@ -1,0 +1,8 @@
+# CallAIcos — robots.txt
+# Sustituye [DOMINIO] por la URL real de la web.
+
+User-agent: *
+Allow: /
+
+# Mapa del sitio (añádelo cuando publiques la web)
+Sitemap: [DOMINIO]/sitemap.xml

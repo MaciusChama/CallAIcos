@@ -1,0 +1,51 @@
+/* ===================================================================
+   CallAIcos — Variables de diseño
+   Tokens de color, tipografía, espaciado y efectos.
+   =================================================================== */
+
+:root {
+  /* Tipografía */
+  --font-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-display: "Sora", "Inter", system-ui, sans-serif;
+
+  /* Paleta base — fondo oscuro sofisticado */
+  --bg: #06070b;
+  --bg-soft: #0a0c12;
+  --surface: #0f1219;
+  --surface-2: #141824;
+  --surface-3: #1a1f2e;
+  --border: rgba(255, 255, 255, 0.07);
+  --border-strong: rgba(255, 255, 255, 0.13);
+
+  /* Texto */
+  --text: #f1f3f8;
+  --text-soft: #c6ccdb;
+  --muted: #8b93a7;
+
+  /* Acentos — gradiente tecnológico */
+  --accent-1: #7dd3fc; /* cielo */
+  --accent-2: #818cf8; /* indigo */
+  --accent-3: #c084fc; /* violeta */
+  --accent-amber: #fbbf24;
+  --gradient: linear-gradient(120deg, var(--accent-1), var(--accent-2) 55%, var(--accent-3));
+  --gradient-soft: linear-gradient(120deg, rgba(125, 211, 252, 0.14), rgba(129, 140, 248, 0.14) 55%, rgba(192, 132, 252, 0.14));
+
+  /* Efectos */
+  --shadow-soft: 0 18px 50px -20px rgba(0, 0, 0, 0.7);
+  --shadow-glow: 0 10px 40px -10px rgba(129, 140, 248, 0.45);
+  --glow-primary: 0 0 60px -12px rgba(129, 140, 248, 0.55);
+
+  /* Geometría */
+  --radius-sm: 10px;
+  --radius: 16px;
+  --radius-lg: 24px;
+  --container: 1160px;
+  --gutter: clamp(20px, 4.5vw, 32px);
+  --nav-h: 76px;
+
+  /* Movimiento */
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --t-fast: 160ms;
+  --t-med: 320ms;
+  --t-slow: 640ms;
+}
